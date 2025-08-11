@@ -1,0 +1,7 @@
+<h1>Danh sách thành viên</h1>
+<a href="{% url 'add_member' %}">Thêm thành viên mới</a>
+<ul>
+{% for member in members %}
+    <li>{{ member.firstname }} {{ member.lastname }} - {{ member.email }}</li>
+{% endfor %}
+</ul>
